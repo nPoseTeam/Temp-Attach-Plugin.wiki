@@ -1,4 +1,4 @@
 # Table of contents
 
-[[nPose Wiki Home|home]]
+[[TempAttach Plugin Wiki Home|home]]
 * [[Menu System]]
