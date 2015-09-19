@@ -7,7 +7,7 @@ The steps to make this object are as follows:
 
 1. Place both the [nPose Prop Plugin](https://github.com/HowardBaxton/Prop-Plugin/blob/master/Prop%20Plugin.lsl) and the [Click Object for TempAttach](https://github.com/HowardBaxton/Temp-Attach-Plugin/blob/master/nPose%20Click%20to%20Attach.lsl) plugin into the object to become the temp attach item.
 2. Set the [attach point](http://wiki.secondlife.com/wiki/LlAttachToAvatarTemp) in the description field of the object.
-3. Take back into inventory and attach the object to the intended attach point and adjust to suit.
+3. Take back into inventory and attach the object to the intended attach point and adjust to suit.  These adjustments will be remembered by the object next time it is attached.
 4. Detach the object and place the object into the contents of the prim where the nPose Core script resides.
 5. Rez the object as a prop.
 
