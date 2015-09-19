@@ -6,7 +6,7 @@ A prop in quiet mode would work nicely for this functionality.  As well a specia
 
 The steps to make this object are as follows:
 
-1. Place both the [nPose Prop Plugin](https://github.com/HowardBaxton/Prop-Plugin/blob/master/Prop%20Plugin.lsl) and the [Click Object for TempAttach](https://github.com/HowardBaxton/Temp-Attach-Plugin/blob/master/nPose%20TempAttach%20object.lsl) plugin into the object to become the temp attach item.
+1. Place both the [nPose Prop Plugin](https://github.com/HowardBaxton/Prop-Plugin/blob/master/Prop%20Plugin.lsl) and the [Click Object for TempAttach](https://github.com/HowardBaxton/Temp-Attach-Plugin/blob/master/nPose%20Click%20to%20Attach.lsl) plugin into the object to become the temp attach item.
 2. Place the object into the contents of the prim where the nPose Core script resides.
 3. Rez the object as a prop.
 
