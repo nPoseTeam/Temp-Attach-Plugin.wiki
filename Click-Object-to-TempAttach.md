@@ -7,8 +7,10 @@ A prop in quiet mode would work nicely for this functionality.  As well a specia
 The steps to make this object are as follows:
 
 1. Place both the [nPose Prop Plugin](https://github.com/HowardBaxton/Prop-Plugin/blob/master/Prop%20Plugin.lsl) and the [Click Object for TempAttach](https://github.com/HowardBaxton/Temp-Attach-Plugin/blob/master/nPose%20Click%20to%20Attach.lsl) plugin into the object to become the temp attach item.
-2. Place the object into the contents of the prim where the nPose Core script resides.
-3. Rez the object as a prop.
+2. Set the [attach point](http://wiki.secondlife.com/wiki/LlAttachToAvatarTemp) in the description field of the object.
+3. Take back into inventory and attach the object to the intended attach point and adjust to suit.
+4. Detach the object and place the object into the contents of the prim where the nPose Core script resides.
+5. Rez the object as a prop.
 
 The object will now act as a prop and will present the Avatar who clicks this object with a permissions dialog to temp attach it to your Avatar.
 
