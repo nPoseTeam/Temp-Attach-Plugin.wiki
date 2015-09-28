@@ -44,4 +44,5 @@ We can also setup something that will happen when the AV seated in seat1 is no l
 We can now add a second seat with all associated lines such as follows:
 
     `ANIM|meditation|<0.8,0,0.8>|<0,0,180>`
-    
+
+For a complete list of the attach points and the integer associated with each point, look at the following web link: (http://wiki.secondlife.com/wiki/LlAttachToAvatarTemp)
